@@ -11,12 +11,13 @@ Stream **only the screen and sound you choose** to phones, PCs and TVs on the sa
 - **Runs on your own network.** Video goes straight from your PC to the viewer (WebRTC). No account, no outside server, no time limit.
 - **Screen sources**: a monitor, a single window, a capture card or webcam (sent directly, without passing through the PC screen), a video file, or the screen of a phone or another PC.
 - **Audio sources**: an output device, a single app (or everything except one app), microphones and capture card audio. Mix several with separate volumes.
-- **Ultra low latency preset** for games: hardware H.264, 60 fps, 1080p, minimal buffering on the viewer side.
+- **Ultra low latency preset** for games: hardware H.264, 60 fps, 1080p, minimal buffering on the viewer side. Your own quality and enhancement settings can be **saved as presets** and applied in one click.
 - **Picture enhancement on the GPU**: super resolution (NVIDIA DLSS / DLAA, NVIDIA RTX™ Video, AMD FSR™, Intel® XeSS, Anime4K), frame generation (NVIDIA VFG, DLSS Frame Generation, FSR 3, motion interpolation), anti-aliasing, noise reduction and color correction. Everything needed is included.
 - **Phones as sources**: Android over Wireless debugging (screen, sound and control, no app to install), iPhone and iPad over AirPlay screen mirroring, any device's browser, and RTMP broadcast apps.
-- **It remembers** the window position, the chosen sources and volumes, the address and port. When a chosen window, device or app disappears, it switches back as soon as it returns.
+- **It remembers** the position and size of the window and panels, the settings, the chosen sources and volumes, the address and port. When a chosen window, device or app disappears, it switches back as soon as it returns.
 - **Keeps going in the background**: minimized windows can be chosen and streamed, and minimizing a window you are streaming does not stop it.
 - **Access from the internet** if you want it (off by default): opens router ports automatically, shows the public IP, port and QR code, and is protected by a PIN.
+- **Arrange it your way**: drag panels to move them and drag their borders to resize. Preview and the viewer list can be opened in separate windows.
 - Preview in full screen (with a control panel for phones), performance dashboard (F3), access PIN, QR code for viewers.
 - Korean, English, Japanese, Simplified and Traditional Chinese. The viewer page follows the language of the device it is opened on.
 
