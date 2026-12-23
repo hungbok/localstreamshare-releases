@@ -17,7 +17,7 @@ Stream **only the screen and sound you choose** to phones, PCs and TVs on the sa
 - **It remembers** the position and size of the window and panels, the settings, the chosen sources and volumes, the address and port. When a chosen window, device or app disappears, it switches back as soon as it returns.
 - **Keeps going in the background**: minimized windows can be chosen and streamed, and minimizing a window you are streaming does not stop it.
 - **Access from the internet** if you want it (off by default): opens router ports automatically, shows the public IP, port and QR code, and is protected by a PIN.
-- **Arrange it your way**: drag panels to move them and drag their borders to resize. Preview and the viewer list can be opened in separate windows.
+- **Arrange it your way**: drag panels to move them and drag their borders to resize. Preview and the viewer list can be opened in separate windows, where the preview fills the whole window edge to edge.
 - Preview in full screen (with a control panel; can be shared or captured with Discord, OBS and others), performance dashboard (F3), access PIN, QR code for viewers.
 - Korean, English, Japanese, Simplified and Traditional Chinese. The viewer page follows the language of the device it is opened on.
 
